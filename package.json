@@ -1,0 +1,21 @@
+{
+  "name": "facebook-content-generator",
+  "version": "1.0.0",
+  "description": "Automated daily content generator for Kiran Shahzadi | Gujranwala Facebook page",
+  "main": "generate-content.js",
+  "scripts": {
+    "generate": "node generate-content.js",
+    "test": "node generate-content.js"
+  },
+  "keywords": [
+    "facebook",
+    "content",
+    "education",
+    "automation"
+  ],
+  "author": "Kiran Shahzadi",
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^8.5.0"
+  }
+}
