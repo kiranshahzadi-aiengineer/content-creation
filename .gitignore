@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Generated content (daily outputs)
+generated-content/
+
+# Temporary files
+~$*.docx
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
